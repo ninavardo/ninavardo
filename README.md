@@ -3,7 +3,7 @@
 🎓 I'm a student currently studying **IT** at Georgian-American University.  
 🚀 Currently working on: a big project related to travel assistance.  
 🌍 Languages: Georgian 🇬🇪 | English | Russian  
-💻 Tech Stack: HTML, CSS, JavaScript, React, Python, SQL, and more.  
+💻 Tech Stack: HTML, CSS, JavaScript, C++, Python, SQL, and more.  
 🌱 Learning: React, Node.js, Python, Express  
 💡 Fun Fact: I love swimming and exploring new cultures! 🏊‍♀️✈️  
 📫 How to reach me: [ninavardo5@gmail.com](mailto:ninavardo5@gmail.com)  
