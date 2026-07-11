@@ -6,7 +6,7 @@
 💻 Tech Stack: HTML, CSS, JavaScript, C++, Python, SQL, and more.  
 🌱 Learning: React, Node.js, Python, Express  
 💡 Fun Fact: I love swimming and exploring new cultures! 🏊‍♀️✈️  
-📫 How to reach me: [ninavardo5@gmail.com](mailto:ninavardo5@gmail.com)  
+📫 How to reach me: [ninavardo5@gmail.com](mailto:ninavardosanidze06@gmail.com)  
 🔗 Connect with me: [LinkedIn](https://www.linkedin.com/in/nina-vardosanidze-57b500338)
 
 ### 🔧 Tech Stack
